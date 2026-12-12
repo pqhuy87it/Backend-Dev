@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-12-02T07:33:35Z",
+  "schema": "claude-obsidian.source-ledger.v1",
+  "sources": {
+    "src-0fff84fd1012eee9da01": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "abd4427045b393c77fd944b5d3a5d88ebf686b804194ed7fd979070a5751f2b3",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Ký số HMAC-SHA256, Chống SSRF & Bảo vệ dữ liệu nhạy cảm (PII Masking).md"
+      },
+      "pages": [
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Idempotency xuyên tầng.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Ký số HMAC-SHA256, Chống SSRF & Bảo vệ dữ liệu nhạy cảm (PII Masking)"
+    },
+    "src-2621aa0234e249ec608d": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "cffb46127ed07ebf1832918e20c62f58fce8f4c1fa48ddfb6fca084ea88fe7ab",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Backend/khái niệm Microservices.md"
+      },
+      "pages": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "khái niệm Microservices"
+    },
+    "src-3e45050cc4b878096bba": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "a921d8511528e3a461fbb7605a97054f7b43edc08365605724820c8e45203ede",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Authentication OAuth - OpenID Connect.md"
+      },
+      "pages": [
+        "wiki/concepts/Bản đồ xác thực Web.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Authentication OAuth - OpenID Connect"
+    },
+    "src-49fa92e7fedbd57cea8c": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "f212445ad4ab623557b7d96dfa7eb139ba7ef64c0dee39fbb6b187580b4ac13f",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Kiến trúc Multi-Tenant, Phân quyền RBAC Fail-Closed & S2S Delegation.md"
+      },
+      "pages": [
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Kiến trúc Multi-Tenant, Phân quyền RBAC Fail-Closed & S2S Delegation"
+    },
+    "src-52dfea008c1d4aeb8d27": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "058f69bdb267e12f8deec1dee15e4acdc8fa8810c07c7b0cf8774adac20f29e2",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Optional-Auth & Cookie Security.md"
+      },
+      "pages": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Optional-Auth & Cookie Security"
+    },
+    "src-5fbd599e200380629b6d": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "cb36da01112bf03843c7d73b62d59b9c5f375a3eeb62b0d8716cc23feaba8c56",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md"
+      },
+      "pages": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency"
+    },
+    "src-6545d30b29499015d89e": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "e21cad8fa5bb99dd8ddf573e0fac1b4819d93e341e53678afeec0ffd0ad1cc0d",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Message Broker: Kafka, RabbitMQ.md"
+      },
+      "pages": [
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Message Broker: Kafka, RabbitMQ"
+    },
+    "src-70e1adc597281167ce3d": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "db396457d5e6f1be50a1d4a5d831a196fc6bd29404ae68106cfcdc8d7576d5f3",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Backend/Distributed N+1 Problem.md"
+      },
+      "pages": [
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Distributed N+1 Problem"
+    },
+    "src-965e46bae7f127683ba9": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "c5e6e958d0f0a0318f1a044aa48c092834ce797a158359d4d6963accb14c5807",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "HTTP, HTTP Methods, HTTP Status Codes.md"
+      },
+      "pages": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "HTTP, HTTP Methods, HTTP Status Codes"
+    },
+    "src-adbed0cce74d51aad17e": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "99b6e48829e0cd36dffe54cfe2fc849ec048b6f0a404c7d00c4bd85ff0486849",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "Backend/Giao tiếp Microservices (gRPC, HTTP).md"
+      },
+      "pages": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "Giao tiếp Microservices (gRPC, HTTP)"
+    },
+    "src-cb8bb0bc45551b690d79": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "6cc2a6014845ecf8400326c6be4a50a74296e4d2d9a88619a4c1ad777155fd8c",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "CSRF (Cross-Site Request Forgery).md"
+      },
+      "pages": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "CSRF (Cross-Site Request Forgery)"
+    },
+    "src-df4cf679fa48a0b35fd2": {
+      "authority": "secondary",
+      "content_kind": "document",
+      "content_sha256": "aaa8a0486a1679b54a05d227552193457fb426a2d615235512080b3c06cb2a91",
+      "independence_key": "vault-owner-study-notes",
+      "ingested_at": "2026-12-02",
+      "origin": {
+        "kind": "file",
+        "locator": "JWT(JSON Web Token).md"
+      },
+      "pages": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      ],
+      "refresh_due": "2027-12-02",
+      "retrieved_at": null,
+      "review_status": "active",
+      "supersedes": null,
+      "title": "JWT(JSON Web Token)"
+    }
+  }
+}

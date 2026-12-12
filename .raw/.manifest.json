@@ -1,0 +1,152 @@
+{
+  "address_map": {
+    "wiki/concepts/Bản đồ xác thực Web.md": "c-000001",
+    "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md": "c-000003",
+    "wiki/concepts/Fail-open và Fail-closed.md": "c-000004",
+    "wiki/concepts/Idempotency xuyên tầng.md": "c-000002",
+    "wiki/concepts/Microservices - đường đọc và đường ghi.md": "c-000005",
+    "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md": "c-000006"
+  },
+  "description": "Ingest delta tracker. Source payloads are create-only.",
+  "sources": {
+    "Authentication OAuth - OpenID Connect.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Bản đồ xác thực Web.md"
+      ],
+      "sha256": "a921d8511528e3a461fbb7605a97054f7b43edc08365605724820c8e45203ede",
+      "source_id": "src-3e45050cc4b878096bba"
+    },
+    "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "cb36da01112bf03843c7d73b62d59b9c5f375a3eeb62b0d8716cc23feaba8c56",
+      "source_id": "src-5fbd599e200380629b6d"
+    },
+    "Backend/Distributed N+1 Problem.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      ],
+      "sha256": "db396457d5e6f1be50a1d4a5d831a196fc6bd29404ae68106cfcdc8d7576d5f3",
+      "source_id": "src-70e1adc597281167ce3d"
+    },
+    "Backend/Giao tiếp Microservices (gRPC, HTTP).md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      ],
+      "sha256": "99b6e48829e0cd36dffe54cfe2fc849ec048b6f0a404c7d00c4bd85ff0486849",
+      "source_id": "src-adbed0cce74d51aad17e"
+    },
+    "Backend/khái niệm Microservices.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "cffb46127ed07ebf1832918e20c62f58fce8f4c1fa48ddfb6fca084ea88fe7ab",
+      "source_id": "src-2621aa0234e249ec608d"
+    },
+    "CSRF (Cross-Site Request Forgery).md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "6cc2a6014845ecf8400326c6be4a50a74296e4d2d9a88619a4c1ad777155fd8c",
+      "source_id": "src-cb8bb0bc45551b690d79"
+    },
+    "HTTP, HTTP Methods, HTTP Status Codes.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "c5e6e958d0f0a0318f1a044aa48c092834ce797a158359d4d6963accb14c5807",
+      "source_id": "src-965e46bae7f127683ba9"
+    },
+    "JWT(JSON Web Token).md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      ],
+      "sha256": "aaa8a0486a1679b54a05d227552193457fb426a2d615235512080b3c06cb2a91",
+      "source_id": "src-df4cf679fa48a0b35fd2"
+    },
+    "Kiến trúc Multi-Tenant, Phân quyền RBAC Fail-Closed & S2S Delegation.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Fail-open và Fail-closed.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "f212445ad4ab623557b7d96dfa7eb139ba7ef64c0dee39fbb6b187580b4ac13f",
+      "source_id": "src-49fa92e7fedbd57cea8c"
+    },
+    "Ký số HMAC-SHA256, Chống SSRF & Bảo vệ dữ liệu nhạy cảm (PII Masking).md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+        "wiki/concepts/Idempotency xuyên tầng.md"
+      ],
+      "sha256": "abd4427045b393c77fd944b5d3a5d88ebf686b804194ed7fd979070a5751f2b3",
+      "source_id": "src-0fff84fd1012eee9da01"
+    },
+    "Message Broker: Kafka, RabbitMQ.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Idempotency xuyên tầng.md",
+        "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "e21cad8fa5bb99dd8ddf573e0fac1b4819d93e341e53678afeec0ffd0ad1cc0d",
+      "source_id": "src-6545d30b29499015d89e"
+    },
+    "Optional-Auth & Cookie Security.md": {
+      "capture": "in-place",
+      "ingested_at": "2026-12-02",
+      "operation_id": "ingest-20261202-backend-notes",
+      "pages_created": [
+        "wiki/concepts/Bản đồ xác thực Web.md",
+        "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md"
+      ],
+      "sha256": "058f69bdb267e12f8deec1dee15e4acdc8fa8810c07c7b0cf8774adac20f29e2",
+      "source_id": "src-52dfea008c1d4aeb8d27"
+    }
+  },
+  "version": 1
+}

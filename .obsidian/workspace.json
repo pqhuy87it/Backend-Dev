@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md",
+                "file": "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency"
+              "title": "Giao tiếp Microservices (gRPC, HTTP)"
             }
           }
         ]
@@ -188,12 +188,38 @@
       "bases:Create new base": false
     }
   },
-  "active": "e574a59957a30d2b",
+  "active": "2ec20a521c02ff27",
   "lastOpenFiles": [
-    "Backend/khái niệm Microservices.md",
-    "Backend",
-    "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
     "Backend/Distributed N+1 Problem.md",
-    "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md"
+    "Kiến trúc Multi-Tenant, Phân quyền RBAC Fail-Closed & S2S Delegation.md",
+    "HTTP, HTTP Methods, HTTP Status Codes.md",
+    "CSRF (Cross-Site Request Forgery).md",
+    "Authentication OAuth - OpenID Connect.md",
+    "wiki/concepts/Microservices - đường đọc và đường ghi.md",
+    "wiki/concepts/Idempotency xuyên tầng.md",
+    "wiki/concepts/Fail-open và Fail-closed.md",
+    "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md",
+    "wiki/concepts/Bản đồ xác thực Web.md",
+    "wiki/questions/Điểm cần kiểm chứng trong ghi chú.md",
+    "wiki/overview.md",
+    "wiki/hot.md",
+    "wiki/index.md",
+    "wiki/questions",
+    "wiki/concepts",
+    "wiki/log.md",
+    "Backend/README.md",
+    "Backend/khái niệm Microservices.md",
+    "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
+    "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md",
+    "wiki/meta/ledgers/source-ledger.json",
+    "wiki/meta/ledgers/claim-ledger.json",
+    "wiki/meta/ledgers",
+    "wiki/meta",
+    "wiki",
+    "inbox",
+    "Message Broker: Kafka, RabbitMQ.md",
+    "Optional-Auth & Cookie Security.md",
+    "Ký số HMAC-SHA256, Chống SSRF & Bảo vệ dữ liệu nhạy cảm (PII Masking).md",
+    "Backend"
   ]
 }

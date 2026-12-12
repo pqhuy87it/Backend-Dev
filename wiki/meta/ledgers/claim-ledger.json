@@ -1,0 +1,1196 @@
+{
+  "claims": {
+    "clm-auth-401-vs-403": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4 cặp mã trạng thái cần phân biệt rạch ròi khi code Backend | \"chuẩn HTTP quy định `401` thực chất mang nghĩa **Unauthenticated**\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Thu hồi phiên: stateless và stateful",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "401 nghĩa là chưa xác thực (client có thể refresh token), còn 403 nghĩa là đã xác thực nhưng thiếu quyền."
+    },
+    "clm-auth-access-token-opaque": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ 5. ID Token vs. Access Token: Sai lầm phổ biến nhất khi code Backend | \"`Access Token` phải được coi là một **chuỗi hộp đen (opaque)**\"",
+          "relation": "supports",
+          "source_id": "src-3e45050cc4b878096bba"
+        }
+      ],
+      "location": {
+        "anchor": "Ba loại danh tính hay bị nhầm",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Phía Client phải coi Access Token là chuỗi opaque, không tự giải mã để lấy danh tính người dùng."
+    },
+    "clm-auth-alg-allowlist": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Điểm yếu cố hữu và 5 lỗi bảo mật cần phòng tránh ở Production | \"luôn truyền cứng danh sách thuật toán cho phép\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Kiểm tra tối thiểu khi nhận token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Khi verify JWT phải truyền cứng danh sách thuật toán cho phép thay vì tin trường alg trong token."
+    },
+    "clm-auth-aud-confused-deputy": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 1. Tại sao OAuth 2.0 không phải là Authentication và OIDC giải quyết gì? | \"Nếu ứng dụng không kiểm tra `aud` (đối tượng đích), kẻ tấn công có thể lấy `Access Token` mà người dùng cấp cho một ứng dụng độc hại\"",
+          "relation": "supports",
+          "source_id": "src-3e45050cc4b878096bba"
+        }
+      ],
+      "location": {
+        "anchor": "Kiểm tra tối thiểu khi nhận token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Nếu ứng dụng không kiểm tra aud, Access Token người dùng cấp cho một ứng dụng khác có thể bị dùng để đăng nhập vào ứng dụng của mình."
+    },
+    "clm-auth-bearer-csrf-immune": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Phân biệt nhanh CSRF và XSS (và khi nào hệ thống miễn nhiễm CSRF) | \"vì trình duyệt không bao giờ tự động đính kèm header `Authorization` khi gửi request từ trang web khác\"",
+          "relation": "supports",
+          "source_id": "src-cb8bb0bc45551b690d79"
+        }
+      ],
+      "location": {
+        "anchor": "Nơi lưu token quyết định mô hình đe dọa",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "API chỉ xác thực bằng header Authorization: Bearer do ứng dụng tự gắn thì không bị CSRF, vì trình duyệt không tự đính kèm header này cho request từ trang khác."
+    },
+    "clm-auth-csrf-ambient-cookie": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "đoạn mở đầu | \"bất kể yêu cầu đó xuất phát từ trang `app.acme.vn` hay từ một trang độc hại `evil.example`\"",
+          "relation": "supports",
+          "source_id": "src-cb8bb0bc45551b690d79"
+        }
+      ],
+      "location": {
+        "anchor": "Nơi lưu token quyết định mô hình đe dọa",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Gốc rễ của CSRF là trình duyệt tự gắn cookie vào request bất kể request xuất phát từ trang nào."
+    },
+    "clm-auth-fetch-metadata": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ Lớp 3: Kiểm tra Fetch Metadata (`Sec-Fetch-Site`) và Header `Origin` (Chuẩn hiện đại, Stateless) | \"Gặp `cross-site` → trả về **`403 Forbidden`** ngay lập tức.\"",
+          "relation": "supports",
+          "source_id": "src-cb8bb0bc45551b690d79"
+        }
+      ],
+      "location": {
+        "anchor": "Mẫu khuyến nghị: BFF giữ token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Tại Gateway/BFF, request ghi có Sec-Fetch-Site: cross-site bị trả 403 ngay, kèm đối chiếu Origin với allowlist."
+    },
+    "clm-auth-host-prefix": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ② Cookie Prefixes (`__Host-` và `__Secure-`) | \"Trình duyệt chỉ chấp nhận lưu cookie bắt đầu bằng `__Host-` nếu nó thỏa mãn đồng thời 3 điều kiện\"",
+          "relation": "supports",
+          "source_id": "src-52dfea008c1d4aeb8d27"
+        },
+        {
+          "locator": "§ Giải phẫu các thuộc tính bảo mật của `Set-Cookie` | \"Tiền tố `__Host-` ở tên cookie ép trình duyệt xác minh cookie đó bắt buộc có `Secure`, `Path=/` và không có thuộc tính `Domain`.\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Mẫu khuyến nghị: BFF giữ token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Tiền tố __Host- buộc cookie phải có Secure, Path=/ và không có Domain, nên cookie không lan sang subdomain."
+    },
+    "clm-auth-idtoken-not-bearer": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 5. ID Token vs. Access Token: Sai lầm phổ biến nhất khi code Backend | \"`ID Token` có `aud` là `client_id` và **không chứa `scope` quyền hạn** cho API.\"",
+          "relation": "supports",
+          "source_id": "src-3e45050cc4b878096bba"
+        }
+      ],
+      "location": {
+        "anchor": "Ba loại danh tính hay bị nhầm",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "ID Token có aud là client_id và không mang scope cho API, nên không được dùng làm Bearer token để gọi Resource Server."
+    },
+    "clm-auth-jwt-no-revocation": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Điểm yếu cố hữu và 5 lỗi bảo mật cần phòng tránh ở Production | \"JWT đã phát hành vẫn tiếp tục vượt qua bước kiểm tra chữ ký cho đến khi chạm mốc `exp`\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Thu hồi phiên: stateless và stateful",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "JWT đã phát hành vẫn qua được bước kiểm tra chữ ký cho đến khi hết exp, nên Access Token cần sống ngắn và có cơ chế Refresh Token hoặc denylist jti."
+    },
+    "clm-auth-localstorage-xss": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Điểm yếu cố hữu và 5 lỗi bảo mật cần phòng tránh ở Production | \"lưu JWT trong `localStorage` dễ bị mã độc **XSS** đánh cắp toàn bộ phiên\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Nơi lưu token quyết định mô hình đe dọa",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Lưu JWT trong localStorage trên web khiến toàn bộ phiên có thể bị mã độc XSS đánh cắp."
+    },
+    "clm-auth-pkce": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Ba tham số chống tấn công bắt buộc | \"Nếu kẻ xấu chặn bắt được `Authorization Code` trên đường redirect, chúng cũng **vô dụng** vì không có `code_verifier`\"",
+          "relation": "supports",
+          "source_id": "src-3e45050cc4b878096bba"
+        }
+      ],
+      "location": {
+        "anchor": "Mẫu khuyến nghị: BFF giữ token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Với PKCE, Authorization Code bị chặn bắt trên đường redirect là vô dụng vì kẻ tấn công không có code_verifier."
+    },
+    "clm-auth-samesite-not-absolute": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ③ Phòng chống CSRF triệt để (Không chỉ dựa vào `SameSite`) | \"nó **không phải là lá chắn tuyệt đối**\"",
+          "relation": "supports",
+          "source_id": "src-52dfea008c1d4aeb8d27"
+        },
+        {
+          "locator": "§ Lớp 2: Cấu hình Cookie `SameSite=Lax` (hoặc `Strict`) | \"Trình duyệt coi `blog.acme.vn` và `app.acme.vn` là **cùng một site**\"",
+          "relation": "supports",
+          "source_id": "src-cb8bb0bc45551b690d79"
+        }
+      ],
+      "location": {
+        "anchor": "Mẫu khuyến nghị: BFF giữ token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "SameSite=Lax không phải lá chắn CSRF tuyệt đối; same-site khác same-origin nên một subdomain bị chiếm vẫn gửi được request kèm cookie."
+    },
+    "clm-auth-session-fixation": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ④ Chống Session Fixation & Quản lý vòng đời Session trên Server | \"xóa Session ID cũ trong Redis và cấp một Session ID hoàn toàn mới\"",
+          "relation": "supports",
+          "source_id": "src-52dfea008c1d4aeb8d27"
+        }
+      ],
+      "location": {
+        "anchor": "Thu hồi phiên: stateless và stateful",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Khi đăng nhập hoặc nâng quyền, server phải xóa Session ID cũ và cấp Session ID mới để chống Session Fixation."
+    },
+    "clm-auth-signed-double-submit": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ B. Signed Double Submit Cookie Pattern (Stateless) | \"Ở dạng Double Submit ngây thơ (không ký), nếu kẻ tấn công chiếm được một subdomain\"",
+          "relation": "supports",
+          "source_id": "src-cb8bb0bc45551b690d79"
+        }
+      ],
+      "location": {
+        "anchor": "Mẫu khuyến nghị: BFF giữ token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Double Submit Cookie không ký bị vượt qua khi kẻ tấn công chiếm được một subdomain, nên token phải được ký HMAC gắn với Session ID."
+    },
+    "clm-auth-verify-claims": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Điểm yếu cố hữu và 5 lỗi bảo mật cần phòng tránh ở Production | \"Chỉ xác minh chữ ký là chưa đủ.\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Kiểm tra tối thiểu khi nhận token",
+        "path": "wiki/concepts/Bản đồ xác thực Web.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Chỉ xác minh chữ ký JWT là chưa đủ; còn phải kiểm tra exp, iss và aud."
+    },
+    "clm-fail-availability-math": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Vấn đề toán học của sự phụ thuộc | \"cứ 20 lần người dùng mở màn hình sẽ có **1 lần bị lỗi 500 Internal Server Error**\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Vì sao phải quyết định từ trước",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Nếu màn hình gom dữ liệu từ 5 service 99% uptime và lỗi bất kỳ service nào cũng làm hỏng cả màn hình, khoảng 1/20 lượt mở sẽ bị lỗi."
+    },
+    "clm-fail-closed-security": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ B. Fail-closed (Hỏng là chặn đứng ngay lập tức) | \"tuyệt đối không được đoán mò hay dùng dữ liệu tạm\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Quy tắc chọn",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Khi service liên quan bảo mật, tiền bạc hoặc quyền truy cập bị lỗi, hệ thống phải Fail-closed và không được đoán hay dùng dữ liệu tạm."
+    },
+    "clm-fail-graceful-degradation": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ④ Cô lập lỗi (Fault Isolation & Bulkhead) | \"chỉ có phần bình luận trên App tạm thời biến mất (*Graceful Degradation*), còn luồng Đặt hàng và Thanh toán vẫn sống khỏe.\"",
+          "relation": "supports",
+          "source_id": "src-2621aa0234e249ec608d"
+        }
+      ],
+      "location": {
+        "anchor": "Cơ chế tạo tín hiệu lỗi",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Khi service phụ (như bình luận) lỗi, chỉ tính năng đó tạm biến mất còn luồng đặt hàng và thanh toán vẫn hoạt động."
+    },
+    "clm-fail-open-rate-limiter": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ A. Fail-open (Hỏng phần phụ vẫn cho qua / chạy tiếp phần chính) | \"API Gateway chọn **Fail-open**: tạm thời cho phép request đi qua vào Backend chính trong lúc chờ Redis hồi phục.\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Quy tắc chọn",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Ghi chú chọn Fail-open cho rate limiter ở API Gateway: khi Redis lỗi, request tạm được cho đi qua."
+    },
+    "clm-fail-policy-engine-deny": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Nguyên tắc Fail-Closed (Default Deny — Mặc định từ chối) | \"tuyệt đối không bao giờ nuốt lỗi rồi cho request đi tiếp\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Quy tắc chọn",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Middleware phân quyền không được nuốt lỗi rồi cho request đi tiếp khi policy engine lỗi."
+    },
+    "clm-fail-timeout-breaker": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 5. Lưu ý quan trọng khi thiết kế giao tiếp HTTP/gRPC | \"Luôn luôn cấu hình `Timeout` (hoặc `Deadline` trong gRPC) cho mọi lệnh gọi mạng, kết hợp với **Circuit Breaker**\"",
+          "relation": "supports",
+          "source_id": "src-adbed0cce74d51aad17e"
+        }
+      ],
+      "location": {
+        "anchor": "Cơ chế tạo tín hiệu lỗi",
+        "path": "wiki/concepts/Fail-open và Fail-closed.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Mọi lệnh gọi mạng đồng bộ cần Timeout (Deadline trong gRPC) kết hợp Circuit Breaker."
+    },
+    "clm-idem-at-least-once": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ B. Tại sao Async Saga bắt buộc phải có Idempotency (Tính lũy đẳng)? | \"cơ chế truyền tin chuẩn là **At-least-once delivery** (Đảm bảo gửi *ít nhất một lần*)\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Nguồn sinh trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Cơ chế truyền tin chuẩn của message broker là at-least-once, nên consumer có thể nhận cùng một message nhiều lần."
+    },
+    "clm-idem-constant-time": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4 quy tắc sống còn khi kiểm tra chữ ký HMAC-SHA256 ở Production | \"Luôn dùng hàm so sánh thời gian hằng số như `crypto.timingSafeEqual` (Node.js) hoặc `hmac.Equal` (Go).\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Webhook: chữ ký, độ tươi và khử trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "So sánh chữ ký phải dùng hàm so sánh thời gian hằng số để tránh Timing Attack."
+    },
+    "clm-idem-hmac-raw-body": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4 quy tắc sống còn khi kiểm tra chữ ký HMAC-SHA256 ở Production | \"Tuyệt đối không dùng `JSON.parse()` rồi `JSON.stringify()` lại để tính chữ ký.\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Webhook: chữ ký, độ tươi và khử trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Chữ ký HMAC của webhook phải được tính trên raw body, không parse JSON rồi stringify lại."
+    },
+    "clm-idem-hmac-timestamp": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4 quy tắc sống còn khi kiểm tra chữ ký HMAC-SHA256 ở Production | \"Chuẩn an toàn là nối thời điểm gửi vào chuỗi ký (ví dụ `${timestamp}.${rawBody}`)\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Webhook: chữ ký, độ tươi và khử trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Thời điểm gửi phải nằm trong chuỗi được ký (ví dụ timestamp.rawBody) để chống replay."
+    },
+    "clm-idem-http-definition": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 2. Phương thức HTTP (HTTP Methods) | \"Gửi cùng một request 1 lần hay 10 lần đều để lại **trạng thái tài nguyên trên server giống hệt nhau**.\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Hai nghĩa của idempotent",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Một HTTP method là idempotent khi gửi 1 lần hay nhiều lần đều để lại cùng trạng thái tài nguyên trên server."
+    },
+    "clm-idem-kafka-partition-order": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Kiến trúc cốt lõi: Topic, Partition & Offset | \"Kafka **chỉ đảm bảo thứ tự nghiêm ngặt bên trong cùng một Partition**, không đảm bảo thứ tự giữa các Partition khác nhau.\"",
+          "relation": "supports",
+          "source_id": "src-6545d30b29499015d89e"
+        }
+      ],
+      "location": {
+        "anchor": "Thứ tự không thay thế idempotency",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Kafka chỉ đảm bảo thứ tự nghiêm ngặt bên trong một Partition, không đảm bảo giữa các Partition."
+    },
+    "clm-idem-kafka-replay": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Kiến trúc cốt lõi: Topic, Partition & Offset | \"**Kafka KHÔNG xóa dữ liệu sau khi Consumer đọc xong**\"",
+          "relation": "supports",
+          "source_id": "src-6545d30b29499015d89e"
+        }
+      ],
+      "location": {
+        "anchor": "Nguồn sinh trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Kafka không xóa dữ liệu sau khi consumer đọc xong, nên có thể đọc lại (replay)."
+    },
+    "clm-idem-key-replays-response": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 3. Các HTTP Headers quan trọng trong kiến trúc Backend | \"thấy khóa đã xử lý xong thì **trả lại nguyên vẹn Response cũ mà không thực thi lại giao dịch**\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Hai nghĩa của idempotent",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Với Idempotency-Key, server thấy khóa đã xử lý xong thì trả lại nguyên Response cũ mà không thực thi lại giao dịch."
+    },
+    "clm-idem-patch-relative": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Những điểm dễ nhầm lẫn trong thực tế Backend | \"nhưng **không lũy đẳng** nếu bạn thực hiện phép toán tương đối\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Hai nghĩa của idempotent",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "PATCH không idempotent khi thực hiện phép toán tương đối (cộng/trừ một lượng) thay vì gán giá trị tuyệt đối."
+    },
+    "clm-idem-rabbitmq-delete-on-ack": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Cơ chế truyền nhận: Push & Xóa sau khi ACK | \"RabbitMQ **xóa vĩnh viễn** tin nhắn đó khỏi Queue\"",
+          "relation": "supports",
+          "source_id": "src-6545d30b29499015d89e"
+        }
+      ],
+      "location": {
+        "anchor": "Nguồn sinh trùng lặp",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "RabbitMQ xóa vĩnh viễn message khỏi Queue sau khi nhận ACK."
+    },
+    "clm-idem-saga-compensation": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ A. Async Saga Pattern là gì? | \"Saga bắt buộc bạn phải viết các **Compensating Transactions (Giao dịch bù trừ)**\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Cài đặt: khóa UNIQUE trong cùng transaction",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Saga thay rollback chung bằng các Compensating Transaction (giao dịch bù trừ) do lập trình viên tự viết."
+    },
+    "clm-idem-unique-same-tx": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Cách triển khai Idempotency thực tế trong Backend | \"Thực hiện trừ tiền trong tài khoản $\\rightarrow$ Lưu kết quả vào bảng `idempotency_records` $\\rightarrow$ `COMMIT` cả hai cùng lúc.\"",
+          "relation": "supports",
+          "source_id": "src-5fbd599e200380629b6d"
+        }
+      ],
+      "location": {
+        "anchor": "Cài đặt: khóa UNIQUE trong cùng transaction",
+        "path": "wiki/concepts/Idempotency xuyên tầng.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Idempotency được cài bằng cách ghi kết quả nghiệp vụ và bản ghi idempotency_records rồi COMMIT cả hai trong cùng một local transaction."
+    },
+    "clm-ms-async-offload": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ 5. Lưu ý quan trọng khi thiết kế giao tiếp HTTP/gRPC | \"Khi tác vụ không cần phản hồi ngay lập tức (ví dụ: gửi email xác nhận, cộng điểm thưởng sau khi mua hàng)\"",
+          "relation": "supports",
+          "source_id": "src-adbed0cce74d51aad17e"
+        }
+      ],
+      "location": {
+        "anchor": "Đường ghi: bất đồng bộ",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Tác vụ không cần phản hồi ngay (gửi email, cộng điểm thưởng) nên chuyển sang xử lý bất đồng bộ qua Message Broker."
+    },
+    "clm-ms-batch-api-contract": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ Quy trình xử lý Batching chuẩn trong Backend | \"mọi API lấy chi tiết theo ID đều nên có phiên bản Batch tương ứng\"",
+          "relation": "supports",
+          "source_id": "src-70e1adc597281167ce3d"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Mọi API lấy chi tiết theo ID nên có phiên bản Batch tương ứng ngay từ khi thiết kế."
+    },
+    "clm-ms-batch-hashmap": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Quy trình xử lý Batching chuẩn trong Backend | \"tuyệt đối không dùng vòng lặp lồng nhau (nested loop $O(N^2)$) để ghép dữ liệu\"",
+          "relation": "supports",
+          "source_id": "src-70e1adc597281167ce3d"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Khi ghép kết quả batch phải dùng Hash Map, không dùng vòng lặp lồng nhau O(N^2)."
+    },
+    "clm-ms-batching": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 2. Giải pháp 1: Batching (Gom nhóm truy vấn) | \"gom $N$ lệnh gọi mạng nhỏ lẻ thành **1 lệnh gọi mạng duy nhất** chứa danh sách các ID cần lấy\"",
+          "relation": "supports",
+          "source_id": "src-70e1adc597281167ce3d"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Batching gom N lệnh gọi mạng nhỏ thành một lệnh chứa danh sách ID cần lấy."
+    },
+    "clm-ms-bounded-context": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ① Phân tách theo miền nghiệp vụ (Domain-Driven Design & Bounded Context) | \"Mỗi service không được tách theo tầng kỹ thuật (như *Database Service*, *Validation Service*), mà phải tách theo **ranh giới nghiệp vụ (Bounded Context)**.\"",
+          "relation": "supports",
+          "source_id": "src-2621aa0234e249ec608d"
+        }
+      ],
+      "location": {
+        "anchor": "Gốc chung: Database-per-Service",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Service phải được tách theo ranh giới nghiệp vụ (Bounded Context), không theo tầng kỹ thuật."
+    },
+    "clm-ms-complexity-moves": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Mặt trái (Trade-offs): Tại sao không phải lúc nào cũng nên dùng Microservices? | \"độ phức tạp không hề biến mất — nó chỉ **chuyển từ bên trong Code ra bên ngoài Hạ tầng mạng**\"",
+          "relation": "supports",
+          "source_id": "src-2621aa0234e249ec608d"
+        }
+      ],
+      "location": {
+        "anchor": "Gốc chung: Database-per-Service",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Microservices không làm độ phức tạp biến mất mà chuyển nó từ code ra hạ tầng mạng."
+    },
+    "clm-ms-consumer-group-limit": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Cơ chế truyền nhận: Pull & Consumer Group | \"Mỗi Partition chỉ được giao cho **tối đa 1 Consumer** xử lý nhằm giữ đúng thứ tự.\"",
+          "relation": "supports",
+          "source_id": "src-6545d30b29499015d89e"
+        }
+      ],
+      "location": {
+        "anchor": "Đường ghi: bất đồng bộ",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Trong một Consumer Group của Kafka, mỗi Partition chỉ giao cho tối đa một Consumer."
+    },
+    "clm-ms-db-per-service": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ② Database-per-Service (Mỗi Service sở hữu Database riêng) | \"`Order Service` **tuyệt đối không được phép** kết nối trực tiếp vào Database của `User Service` để chạy câu lệnh `SELECT` hay `JOIN`.\"",
+          "relation": "supports",
+          "source_id": "src-2621aa0234e249ec608d"
+        }
+      ],
+      "location": {
+        "anchor": "Gốc chung: Database-per-Service",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Một service không được kết nối trực tiếp vào database của service khác để SELECT hay JOIN."
+    },
+    "clm-ms-denormalize-kafka": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ 5. Mô phỏng trực quan: N+1 vs. Batching vs. Batching + Chunking | \"`Order Service` lưu luôn một bản sao `user_name` và `user_avatar` vào bảng `orders` (và đồng bộ ngầm qua Kafka khi user đổi tên)\"",
+          "relation": "supports",
+          "source_id": "src-70e1adc597281167ce3d"
+        }
+      ],
+      "location": {
+        "anchor": "Cầu nối: phi chuẩn hóa qua Kafka",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Với màn hình tải cao, Order Service có thể lưu bản sao user_name và user_avatar và đồng bộ ngầm qua Kafka để bỏ hẳn lệnh gọi liên service."
+    },
+    "clm-ms-eventual-consistency": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4. Mặt trái (Trade-offs): Tại sao không phải lúc nào cũng nên dùng Microservices? | \"Rất khó, phải chấp nhận *Eventual Consistency* và viết *Saga Rollback*\"",
+          "relation": "supports",
+          "source_id": "src-2621aa0234e249ec608d"
+        }
+      ],
+      "location": {
+        "anchor": "Gốc chung: Database-per-Service",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Mất ACID giữa các service buộc phải chấp nhận Eventual Consistency và viết Saga rollback."
+    },
+    "clm-ms-fanout": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 1. Tại sao Microservices cần Message Broker? | \"mà không phải sửa một dòng code nào ở `Order Service`\"",
+          "relation": "supports",
+          "source_id": "src-6545d30b29499015d89e"
+        }
+      ],
+      "location": {
+        "anchor": "Đường ghi: bất đồng bộ",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Với Message Broker, có thể thêm consumer mới mà không phải sửa code của producer."
+    },
+    "clm-ms-grpc-l4-lb": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 5. Lưu ý quan trọng khi thiết kế giao tiếp HTTP/gRPC | \"nếu bạn dùng Load Balancer truyền thống ở tầng TCP (L4), mọi request sẽ bị dồn vào đúng 1 instance duy nhất.\"",
+          "relation": "supports",
+          "source_id": "src-adbed0cce74d51aad17e"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Với gRPC (kết nối HTTP/2 sống lâu), Load Balancer tầng L4 dồn mọi request vào một instance duy nhất."
+    },
+    "clm-ms-n1-internal-ddos": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 1. Bản chất của Distributed N+1 Problem | \"gây sập `User Service` (hiệu ứng **DDoS nội bộ**)\"",
+          "relation": "supports",
+          "source_id": "src-70e1adc597281167ce3d"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Gọi N lệnh nhỏ (kể cả song song) sang service khác có thể làm sập service đích như một cuộc DDoS nội bộ."
+    },
+    "clm-ms-rest-grpc-split": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ 4. Kiến trúc thực tế: Kết hợp cả hai như thế nào? | \"**Traffic East-West (Giữa các Microservices nội bộ):** Dùng **gRPC**.\"",
+          "relation": "supports",
+          "source_id": "src-adbed0cce74d51aad17e"
+        }
+      ],
+      "location": {
+        "anchor": "Đường đọc: đồng bộ và gom dữ liệu",
+        "path": "wiki/concepts/Microservices - đường đọc và đường ghi.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Mô hình phổ biến: REST cho traffic North-South từ client, gRPC cho traffic East-West giữa các service nội bộ."
+    },
+    "clm-trust-effective-intersection": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Giải pháp chuẩn công nghiệp: S2S Delegation với OAuth 2.0 Token Exchange (RFC 8693) | \"Kiểm tra quyền hiệu lực là **phần giao (Intersection)**\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Lạm dụng vị trí tin cậy của máy chủ",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Quyền hiệu lực tại dịch vụ đích là phần giao giữa quyền của người dùng và quyền của service gọi."
+    },
+    "clm-trust-forwarded-host": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 3. Các HTTP Headers quan trọng trong kiến trúc Backend | \"Phải cấu hình Proxy ở biên **xóa và ghi đè** `X-Forwarded-Host` đến từ Internet.\"",
+          "relation": "supports",
+          "source_id": "src-965e46bae7f127683ba9"
+        }
+      ],
+      "location": {
+        "anchor": "Chỉ tin giá trị đã ký hoặc do biên ghi đè",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Proxy ở biên phải xóa và ghi đè X-Forwarded-Host đến từ Internet."
+    },
+    "clm-trust-hs256-shared-secret": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ HS256 (HMAC-SHA256 — Khóa đối xứng) | \"kẻ tấn công lấy được `Secret Key` và có thể **tự ký ra token Admin hợp lệ** cho toàn bộ hệ thống\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Dữ liệu nhạy cảm đi trong chuỗi",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Dùng HS256 giữa nhiều microservice nghĩa là chia sẻ một secret, nên lộ secret ở một service cho phép ký token Admin hợp lệ cho toàn hệ thống."
+    },
+    "clm-trust-jwt-no-pii": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ ② Payload (Dữ liệu / Claims) | \"Tuyệt đối không đưa mật khẩu, số thẻ thanh toán, hay thông tin cá nhân nhạy cảm (PII) vào Payload.\"",
+          "relation": "supports",
+          "source_id": "src-df4cf679fa48a0b35fd2"
+        }
+      ],
+      "location": {
+        "anchor": "Dữ liệu nhạy cảm đi trong chuỗi",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Không được đưa mật khẩu, số thẻ hay PII vào payload JWT, vì JWT chỉ được ký chứ không được mã hóa."
+    },
+    "clm-trust-keyed-hash-phone": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ 4 kỹ thuật xử lý PII: Chọn đúng công cụ cho đúng mục đích | \"*(Tránh dùng SHA-256 trơn vì SĐT chỉ có vài trăm triệu tổ hợp, dễ bị giải ngược trong vài phút).*\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Dữ liệu nhạy cảm đi trong chuỗi",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "normal",
+      "supersedes": null,
+      "text": "Không nên băm số điện thoại bằng SHA-256 trơn vì không gian giá trị nhỏ, dễ bị giải ngược."
+    },
+    "clm-trust-rbac-tenant-scoped": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ RBAC trong Multi-Tenant: Quyền phải gắn chặt với phạm vi Tenant | \"vai trò **không tồn tại toàn cục** mà luôn mang tính cục bộ theo từng Tenant\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Các lớp phòng thủ theo tenant",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Trong hệ thống multi-tenant, vai trò không tồn tại toàn cục mà luôn gắn với phạm vi một tenant."
+    },
+    "clm-trust-rls-last-line": {
+      "assessment": "provisional",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "locator": "§ Hai nguyên tắc sống còn khi triển khai Multi-Tenant (đặc biệt ở Pool Model) | \"Kể cả khi câu lệnh `SELECT * FROM invoices` quên viết điều kiện `WHERE`, PostgreSQL vẫn tự động lọc đúng dữ liệu của Tenant đó\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Các lớp phòng thủ theo tenant",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Với Pool Model, PostgreSQL Row-Level Security vẫn lọc đúng dữ liệu của tenant kể cả khi câu truy vấn quên điều kiện WHERE tenant_id."
+    },
+    "clm-trust-ssrf-no-redirect": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Chiến lược phòng chống SSRF nhiều lớp (Defense in Depth) | \"Đặt `redirect: 'manual'` trên HTTP Client\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Lạm dụng vị trí tin cậy của máy chủ",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "HTTP client gọi URL do người dùng cung cấp phải tắt tự động theo redirect."
+    },
+    "clm-trust-ssrf-pin-ip": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Chiến lược phòng chống SSRF nhiều lớp (Defense in Depth) | \"**gắn trực tiếp IP đã duyệt vào socket kết nối**\"",
+          "relation": "supports",
+          "source_id": "src-0fff84fd1012eee9da01"
+        }
+      ],
+      "location": {
+        "anchor": "Lạm dụng vị trí tin cậy của máy chủ",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Chống SSRF cần tự phân giải DNS, kiểm tra IP rồi gắn trực tiếp IP đã duyệt vào socket kết nối."
+    },
+    "clm-trust-tenant-id-source": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Hai nguyên tắc sống còn khi triển khai Multi-Tenant (đặc biệt ở Pool Model) | \"**Cấm tuyệt đối** việc lấy `tenant_id` từ JSON Body hoặc Query Parameter do Client tự gửi lên\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Chỉ tin giá trị đã ký hoặc do biên ghi đè",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "Không được lấy tenant_id từ JSON body hoặc query parameter do client gửi lên."
+    },
+    "clm-trust-token-exchange": {
+      "assessment": "provisional",
+      "confidence": "high",
+      "evidence": [
+        {
+          "locator": "§ Giải pháp chuẩn công nghiệp: S2S Delegation với OAuth 2.0 Token Exchange (RFC 8693) | \"cho phép `Order Service` hành động **nhân danh người dùng cuối** nhưng với **danh tính minh bạch của cả hai bên**\"",
+          "relation": "supports",
+          "source_id": "src-49fa92e7fedbd57cea8c"
+        }
+      ],
+      "location": {
+        "anchor": "Các lớp phòng thủ theo tenant",
+        "path": "wiki/concepts/Chuỗi tin cậy danh tính và tenant.md"
+      },
+      "notes": "Nguồn duy nhất là ghi chú học tập của chủ vault (secondary, cùng tác giả với mọi nguồn khác); trích dẫn đã được đối chiếu nguyên văn khi ingest nhưng nội dung chưa được kiểm chứng với đặc tả gốc.",
+      "reviewed_at": "2026-12-02",
+      "risk": "high",
+      "supersedes": null,
+      "text": "OAuth 2.0 Token Exchange (RFC 8693) cho phép một service hành động nhân danh người dùng mà vẫn giữ minh bạch danh tính của cả hai bên."
+    }
+  },
+  "generated_at": "2026-12-02T07:33:35Z",
+  "schema": "claude-obsidian.claim-ledger.v1"
+}
