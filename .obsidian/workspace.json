@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
-                "mode": "source",
-                "source": false
+                "file": "Authentication OAuth - OpenID Connect.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Giao tiếp Microservices (gRPC, HTTP)"
+              "title": "Authentication OAuth - OpenID Connect"
             }
           }
         ]
@@ -190,6 +193,9 @@
   },
   "active": "2ec20a521c02ff27",
   "lastOpenFiles": [
+    "authenticaion SAML(Security Assertion Markup Language).md",
+    "node.js/BFF viết bằng Node.js-TypeScript, Core Microservices viết bằng Go, giao tiếp qua gRPC.md",
+    "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
     "Backend/Distributed N+1 Problem.md",
     "Kiến trúc Multi-Tenant, Phân quyền RBAC Fail-Closed & S2S Delegation.md",
     "HTTP, HTTP Methods, HTTP Status Codes.md",
@@ -209,7 +215,6 @@
     "wiki/log.md",
     "Backend/README.md",
     "Backend/khái niệm Microservices.md",
-    "Backend/Giao tiếp Microservices (gRPC, HTTP).md",
     "Backend/Data Composition, Graceful Degradation & Luồng Async Saga - Idempotency.md",
     "wiki/meta/ledgers/source-ledger.json",
     "wiki/meta/ledgers/claim-ledger.json",
